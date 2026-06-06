@@ -1,6 +1,6 @@
 <h1>New Entry</h1>
 
-<form action="/entries" method="post">
+<form action="/entries" method="post" enctype="multipart/form-data">
   <input type="hidden" name="place_id" value="<%= params["place_id"] %>">
 
   <p>
@@ -9,8 +9,8 @@
   </p>
 
   <p>
-    <label for="description_input">Description</label>
-    <input type="text" name="description" id="description_input">
+    <label for="description_input">Description</label><br>
+    <textarea name="description" id="description_input" rows="10" cols="60" style="width: 100%; max-width: 600px;"></textarea>
   </p>
 
   <p>
@@ -18,5 +18,10 @@
     <input type="date" name="occurred_on" id="occurred_on_input">
   </p>
 
-  <button>Save</button>
+  <p>
+    <label for="image_input">Image (optional)</label>
+    <input type="file" name="image" id="image_input" accept="image/*">
+  </p>
+
+  <button class="btn btn-primary">Save</button>
 </form>

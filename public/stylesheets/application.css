@@ -1,0 +1,10 @@
+body {
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  font-size: 16px;
+}
+
+/* Keep entry card images a consistent size so the grid lines up neatly. */
+.card-img-bottom {
+  height: 200px;
+  object-fit: cover;
+}

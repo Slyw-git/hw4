@@ -1,11 +1,13 @@
 <h1>Places</h1>
 
-<ul>
+<% if current_user %>
+  <p>
+    <a href="/places/new" class="btn btn-primary">New place</a>
+  </p>
+<% end %>
+
+<ul style="font-size: 18pt; list-style: none; padding-left: 0;">
   <% for place in @places %>
     <li><a href="/places/<%= place["id"] %>"><%= place["name"] %></a></li>
   <% end %>
 </ul>
-
-<p>
-  <a href="/places/new">New place</a>
-</p>

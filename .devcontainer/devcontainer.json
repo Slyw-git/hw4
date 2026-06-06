@@ -1,6 +1,6 @@
 {
   "name": "Rails Development Environment",
-  "image": "ruby:4.0.1",
+  "image": "ruby:4.0.5",
   "features": {
     "ghcr.io/devcontainers/features/node:1": {},
     "ghcr.io/anthropics/devcontainer-features/claude-code:1": {}
