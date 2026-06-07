@@ -3,6 +3,38 @@ body {
   font-size: 16px;
 }
 
+/* Force all link / button / navbar text to black, no blue anywhere. */
+a,
+a:hover,
+a:focus,
+a:active,
+.btn,
+.btn:hover,
+.btn:focus,
+.btn:active,
+.nav-link,
+.navbar-brand {
+  color: black !important;
+}
+
+/* Buttons: white background, square corners, thicker border. */
+.btn,
+.btn:hover,
+.btn:focus,
+.btn:active {
+  background-color: white !important;
+  border-color: black !important;
+  border-width: 3px !important;
+  border-style: solid !important;
+  border-radius: 0 !important;
+  box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.4) !important;
+  font-size: calc(1rem + 4pt) !important;
+  padding-top: 0.15rem !important;
+  padding-bottom: 0.15rem !important;
+  margin-right: 0.75rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
 /* Keep entry card images a consistent size so the grid lines up neatly. */
 .card-img-bottom {
   height: 200px;

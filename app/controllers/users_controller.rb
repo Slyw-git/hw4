@@ -7,7 +7,13 @@ class UsersController < ApplicationController
     @user.username = params["username"]
     @user.email = params["email"]
     @user.password = params["password"]
-    @user.save
-    redirect_to "/"
+
+    if @user.save
+      session["user_id"] = @user["id"]
+      redirect_to "/"
+    else
+      flash["notice"] = "Could not create account: #{@user.errors.full_messages.join(", ")}"
+      redirect_to "/users/new"
+    end
   end
 end
